@@ -2,7 +2,7 @@
 question: "What is the book Ask, Measure, Learn about?"
 category: "Book & Teaching"
 tags: ["measurement", "analytics", "education"]
-updated: 2026-11-30
+updated: 2026-12-02
 sources:
   - title: "Ask Measure Learn"
     url: "https://www.lutzfinger.com/book/"

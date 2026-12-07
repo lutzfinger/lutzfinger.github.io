@@ -2,7 +2,7 @@
 question: "What is the 'Ask, Measure, Learn' framework?"
 category: "Data & Measurement"
 tags: ["measurement", "analytics"]
-updated: 2026-12-02
+updated: 2026-12-07
 sources:
   - title: "Ask Measure Learn"
     url: "https://www.lutzfinger.com/book/"
